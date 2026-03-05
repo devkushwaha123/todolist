@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    /* justify-content: center; */
+}
+main{
+    width: 100%;
+    height: 30vh;
+    /* background-color: aqua; */
+    display: flex;
+    /* flex-direction:column; */
+    /* border: solid  red; */
+    text-align: center;
+    
+    justify-content: center;
+
+}
+
+.container{
+    border: solid;
+    margin-top: 30px;
+    width: 700px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    gap: 20px;
+    
+}
+.container  input{
+    height: 50px;
+    width: 400px;
+    border-radius: 10px;
+    display: flex;
+    text-align: start;
+    padding-left: 30px;
+}
+.container  button{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(0, 149, 255);
+    color: white;
+    font-weight: 20px;
+    
+}
+.textarea{
+    width: 1000px;
+    height: 50vh;
+    /* border: solid; */
+    border-radius: 10px;
+    /* display: flex; */
+    
+    /* flex-direction: column; */
+    gap: 10px;
+    
+}
+.apra{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(248, 246, 246);
+    border-radius:10px;
+    border: none;
+    /* border: solid; */
+    display: flex;
+    margin-top: 5px;
+    align-items: center;
+    padding-left: 20px;
+    position: relative;
+    
+}
+.ins{
+    height:50px;
+    position: absolute;
+    width: 690px;
+    border-radius: 10px;
+    /* display: flex; */
+    margin-top: 5px;
+    align-items: center;
+    padding-left:20px ;
+    /* text-align: start; */
+    /* padding-left: 30px; */
+    /* border: solid; */
+}
+.hello{
+    width:200px ;
+    height: 300px;
+    border: solid ;
+    position: absolute;
+    display: flex;
+    justify-content: start;
+    border-radius: 5px;
+    background-color: rgb(179, 233, 242);
+    margin-top: 300px;
+    margin-left: 800px;
+}
+.delet{
+    height:50px ;
+    width: 20%;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(243, 69, 69);    
+    color: white;
+    margin-right: 10px;
+}
+.edit{
+    height: 50px;
+    width: 20%;
+    margin-top: 5px;
+    border-radius:10px ;
+    border: none;
+    background-color: rgb(207, 201, 201);
+    color: black; 
+     margin-right: 10px; 
+}
+.contain{
+    /* border: solid; */
+    display: flex;
+    gap: 20px;
+}
+.check{
+    width: 50px;
+    height: 50px;
+    margin-top:5px ;
+}

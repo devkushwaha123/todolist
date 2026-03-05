@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+
+        <main>
+            <div class="container">
+                <input type="" name="" id=""  placeholder="please enter the text">
+                <button>Add</button>
+                <P>X</P>
+            </div>
+        </main>
+        <div class="textarea"></div>
+    </section>
+
+    <script>
+        let section=document.querySelector('main')
+        let main=document.querySelector('main') 
+        let container=document.querySelector('.container')
+        let inp=document.querySelector('input')
+        let btn=document.querySelector('button')
+        let text=document.querySelector('.textarea')
+        let p=document.querySelector('p')
+
+        btn.addEventListener('click',()=>{
+            let paragraph=document.createElement('p')
+            
+            let radio=document.createElement('input')
+            radio.classList.add('check')
+            radio.type='checkbox'
+            
+            
+            
+            let contain=document.createElement('div')
+            contain.classList.add('contain')
+            contain.appendChild(radio)
+            
+            
+            
+            paragraph.classList.add('apra')
+            paragraph.innerText=inp.value
+            contain.appendChild(paragraph)
+            
+            
+            
+            
+            let edit=document.createElement('button')
+            edit.innerText='Edit'
+            edit.classList.add('edit')
+            contain.appendChild(edit)
+            
+            let ins=document.createElement('input')
+        
+            let isedit = false   
+
+edit.addEventListener('click', () => {
+
+    if (!isedit) {
+        let ins = document.createElement('input')
+        ins.type = 'text'
+        ins.value = paragraph.innerText
+        ins.classList.add('ins')
+        paragraph.parentElement.appendChild(ins)
+        edit.innerText = 'Save'
+        isedit = true
+    } else {
+        let ins = document.querySelector('.ins')
+        paragraph.innerText = ins.value
+        ins.remove()
+        edit.innerText = 'Edit'
+        isedit = false
+    }
+
+})
+
+
+            let delet=document.createElement('button')
+            delet.classList.add('delet')
+            contain.appendChild(delet)
+            delet.innerText='Delete'
+            delet.addEventListener('click',()=>{
+                paragraph.remove()
+                delet.remove()
+                radio.remove()
+                edit.remove()
+            })
+
+
+            radio.addEventListener('click',()=>{
+                paragraph.style.textDecoration='line-through red'
+                paragraph.style.textDecorationThickness=' 2px';
+                delet.style.opacity='0.5'
+                delet.style.pointerEvents='none'
+                edit.style.opacity='0.5'
+                edit.style.pointerEvents='none'
+
+            })
+
+
+
+            text.appendChild(contain)
+            
+            
+            // text.appendChild(paragraph)
+            inp.value=''
+        })
+
+        let ps=document.createElement('div')
+        let count=1
+        p.addEventListener('click',()=>{
+            if(count===1){
+
+                ps.classList.add('hello')
+                container.appendChild(ps)
+                count=0
+            }
+            else{
+                ps.remove()
+                count=1
+                
+            }
+
+        })
+
+
+    </script>
+</body>
+</html>
